@@ -29,8 +29,8 @@ Tabular CUASHI Ontology for SWITCH-ON
 | Chemical   | Oxygen Demand        |                        |
 | Chemical   | Radiochemical        |                        |
 | Chemical   | Stable Isotopes      |                        |
-| Physical   | Area                 | Area, atmosphere       |
-| Physical   | Area                 | Area, ice              |
+| Physical   | Area                 | atmosphere             |
+| Physical   | Area                 | ice                    |
 | Physical   | Density              |                        |
 | Physical   | Energy               | flux                   |
 | Physical   | Flux                 | discharge              |
@@ -45,7 +45,7 @@ Tabular CUASHI Ontology for SWITCH-ON
 | Physical   | Level                | snow                   |
 | Physical   | Level                | stream                 |
 | Physical   | Level                |                        |
-| Physical   | Optical              | Optical, water         |
+| Physical   | Optical              | water                  |
 | Physical   | Pressure             | air                    |
 | Physical   | Pressure             | water                  |
 | Physical   | Temperature          |                        |
