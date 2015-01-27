@@ -1,4 +1,4 @@
-###Tabular CUASHI Ontology for SWITCH-ON.
+###Tabular CUASHI Ontology for SWITCH-ON
 Related TagGroup in MetaData Repository: _CUASHI_
 
 | Nav1[1]    | Search1[2]           | Search2[3]              |
