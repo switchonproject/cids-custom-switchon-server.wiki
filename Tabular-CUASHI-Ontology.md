@@ -1,7 +1,8 @@
 ###Tabular CUASHI Ontology for SWITCH-ON
 Related TagGroup in MetaData Repository: _CUASHI_
+Columns A, B, and D selected from [CUASHI Tabular Ontology Table](http://his.cuahsi.org/ontologyfiles.html).
 
-| Nav1[1]    | Search1[2]           | Search2[3]              |
+| Nav1 [B]    | Search1 [C]           | Search2 [D]           |
 |------------|----------------------|-------------------------|
 | Physical   | Level                | Level, ice              |
 | Physical   | Level                | Level, snow             |
