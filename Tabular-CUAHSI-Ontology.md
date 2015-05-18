@@ -1,6 +1,6 @@
-###Tabular CUASHI Ontology for SWITCH-ON
-Related TagGroup in MetaData Repository: _CUASHI_
-Columns A, B, and D selected from [CUASHI Tabular Ontology Table](http://his.cuahsi.org/ontologyfiles.html).
+###Tabular CUAHSI Ontology for SWITCH-ON
+Related TagGroup in MetaData Repository: _CUAHSI_
+Columns A, B, and D selected from [CUAHSI Tabular Ontology Table](http://his.cuahsi.org/ontologyfiles.html).
 
 | Nav1 [B]    | Search1 [C]           | Search2 [D]           |
 |------------|----------------------|-------------------------|
